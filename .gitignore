@@ -1,0 +1,58 @@
+# Environment and secrets
+.env
+.env.*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+
+# Private application data
+data/
+logs/
+log/
+output/
+outputs/
+reports/
+report/
+backups/
+backup/
+Archive/
+archive/
+
+# Private configuration
+config/holdings.json
+config/positions.private.json
+
+# Obsidian and private research/control plane
+.obsidian/
+行业/
+Decision/
+Scorecard/
+History/
+Market Snapshot/
+Telegram Message/
+
+# Historical and backup copies
+*.bak
+*.bak.*
+*.bak_*
+*.bak-*
+*.bak*
+*.backup
+*.backup.*
+*.backup*
+*.orig
+*.tmp
+*~

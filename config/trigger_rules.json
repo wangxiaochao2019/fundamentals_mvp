@@ -1,0 +1,51 @@
+{
+  "default": {
+    "dividend_yield_hit_zone": 4.0,
+    "total_light_rules": {
+      "红灯": {
+        "level": "警告",
+        "reason": "总灯红灯，需复查基本面风险"
+      },
+      "橙灯": {
+        "level": "警告",
+        "reason": "总灯橙灯，信号恶化"
+      },
+      "黄灯": {
+        "level": "观察",
+        "reason": "总灯黄灯，维持跟踪"
+      },
+      "绿灯": {
+        "level": "观察",
+        "reason": "总灯绿灯，基本面信号较稳"
+      },
+      "家电关键指标不足": {
+        "level": "观察",
+        "reason": "家电关键指标不足，需补齐数据，维持跟踪"
+      },
+      "AI算力/电力设备行业模板v0": {
+        "level": "观察",
+        "reason": "AI算力/电力设备核心订单/景气度数据待接入，维持跟踪"
+      }
+    }
+  },
+  "stocks": {
+    "600519": {
+      "dividend_yield_hit_zone": 4.0
+    },
+    "000333": {
+      "dividend_yield_hit_zone": 5.0
+    },
+    "000651": {
+      "dividend_yield_hit_zone": 7.0
+    },
+    "600690": {
+      "dividend_yield_hit_zone": 4.0
+    },
+    "002032": {
+      "dividend_yield_hit_zone": 5.5
+    },
+    "600900": {
+      "dividend_yield_hit_zone": 4.5
+    }
+  }
+}
